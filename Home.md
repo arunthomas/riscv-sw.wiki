@@ -361,18 +361,20 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## coreboot ##
 
-* Maintainer(s): Ron Minnich (Google)
-* Version: 4.04.0
-* Status:
-* Upstreaming status:
+* Maintainer(s): Ron Minnich (Google), Jonathan Neuschäfer
+* Version: master
+* Status: runs on spike, lowRISC/Nexys4DDR. Linux doesn't quite work yet.
+* Upstreaming status: upstream
 * Future work:
 * RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
+* Upstream repository: https://review.coreboot.org/cgit/coreboot.git/
+* Privileged Spec: 1.9
 * User Spec: 2.0
 * ABI:
 
 https://riscv.org/wp-content/uploads/2016/01/Tues1345-riscvcoreboot.pdf
+https://www.youtube.com/watch?v=-KnwZzbvp1c (coreboot on RISC-V, Ron Minnich, coreboot conference 2016)
+https://www.youtube.com/watch?v=CDNIWuf1jAk (coreboot on RISC-V, Ron Minnich, RISC-V workshop)
 
 ## UEFI ##
 
