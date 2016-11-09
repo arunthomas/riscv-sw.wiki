@@ -133,13 +133,13 @@ https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=e23eba971dd4
 ## Fedora ##
 
 * Maintainer(s): Richard WM Jones, Stefan O’Rear, David Abdurachmanov
-* Version:
-* Status: All packages Fedora @Core group built, except dracut and plymouth
+* Version: 25
+* Status: All packages from Fedora, but concentrating on @Core group (except dracut and plymouth)
 * Upstreaming status: Upstreamed
 * Future work:
 * RISC-V repository:
 * Upstream repository:
-* Privileged Spec: 1.9
+* Privileged Spec: (depends on kernel used)
 * User Spec: 2.0
 * ABI:
 * Links: http://fedoraproject.org/wiki/Architectures/RISC-V
