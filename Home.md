@@ -22,8 +22,22 @@ https://groups.google.com/a/groups.riscv.org/forum/#!msg/sw-dev/2BqnHsreb6E/f8pT
 
 https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=e23eba971dd409b999dd83d8df0f842680c1c642
 
-## GDB ##
+## Debugging ##
 
+### Gdb ###
+
+Is part of binutils, see above.
+
+### OpenOCD ###
+
+* Maintainer(s): Tim Newsome (SiFive)
+* Version: 0.10.0-dev
+* Upstreaming status: Not started
+* Future work: Waiting for spec to stabilize
+* RISC-V repository: https://github.com/sifive/openocd
+* Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
+* Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
+* Supported Debug Spec version: 0.11
 
 ## GCC ##
 
