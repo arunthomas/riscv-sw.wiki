@@ -343,7 +343,7 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
-## Jikes RVM ##
+## Jikes RVM (Java Virtual Machine)##
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
 * Version:
@@ -356,6 +356,18 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
+## OpenJDK/HotSpot (Java Virtual Machine) ##
+
+* Maintainer(s): Michael Knyszek, Martin Maas (University of California, Berkeley)
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
+* RISC-V repository:
+* Upstream repository:
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
 
 # Booting #
 
