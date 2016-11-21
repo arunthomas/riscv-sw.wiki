@@ -43,7 +43,7 @@ Is part of binutils, see above.
 
 * Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (University of California, Berkeley)
 * Version: 6.1.0
-* Upstreaming status: Patches submitted
+* Upstreaming status: Pre-submission cleanup
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-gcc
 * Upstream repository:
