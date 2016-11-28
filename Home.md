@@ -96,10 +96,10 @@ Is part of binutils, see above.
 
 ## QEMU ##
 
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
 * Version: 2.7.50
-* Upstreaming status: Patches submitted
-* Future work:
+* Upstreaming status: Patches submitted (linux-user mode)
+* Future work: Upstreaming system mode (after privileged spec stabilizes, per upstream request)
 * RISC-V repository: https://github.com/riscv/riscv-qemu
 * Upstream repository: http://git.qemu.org/qemu.git
 * Privileged Spec: 1.9
