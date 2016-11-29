@@ -333,10 +333,10 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## Go ##
 
-* Maintainer(s): Benjamin Barenblat (Google)
+* Maintainer(s): Benjamin Barenblat and Michael Pratt (Google)
 * Version: HEAD
-* Status:
-* Upstreaming status:
+* Status: incomplete (runtime does not work yet)
+* Upstreaming status: once runtime works, likely in 2017
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-go
 * Upstream repository: https://github.com/golang/go
